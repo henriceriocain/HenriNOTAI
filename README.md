@@ -1,18 +1,7 @@
-# CSCI 2170: Intro to Server-Side Scripting
-
-## Assignment
-
-* Assignment 2
-
 ## Developer info
 
 * Full name: Henri Cerio-Cain
-* B00/B01 number: B00941447
 * Dal email address: henriceriocain@dal.ca
-
-## Gitlab assignment folder
-
-* https://git.cs.dal.ca/courses/2025-Fall/csci-2170/assignments/a2/scain.git
 
 ## Henri!AI
 
