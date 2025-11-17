@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Henri!AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+
+  <body>
+    
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../public/index.html">Henri!AI</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="/scain/pages/about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/scain/pages/help.html">Help</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Greeting -->
+    <section id="greeting" class="pt-5 justify-content-center text-center">
+    </section>
+
+    <div class="justify-content-center text-center">
+      <!-- Theme -->
+      <div id="theme">
+        <button type="button" class="btn btn-dark m-2" id="dark-button">Dark</button>
+        <button type="button" class="btn btn-light m-2" id="light-button">Light</button>
+      </div>
+      <!-- Clear history button -->
+      <div id="clear-history">
+        <button type="button" id="clear-history-button" class="btn btn-primary btn-lg m-1">Clear History</button>
+      </div>
+    </div>
+ 
+    <!-- Conversation history -->
+    <div id="conversation-history" class="m-5 d-flex flex-column">
+    </div>
+
+    <!-- Input -->
+    <div class="fixed-bottom input-group mb-3 p-4">
+      <input type="text" id="user-input" class="form-control" placeholder="Type here..." aria-label="Recipient’s username" aria-describedby="button-addon2">
+      <button class="btn btn-primary p-3" type="button" id="button-addon2">Send</button>
+    </div>
+
+    <!-- Theme options -->
+     <style>
+      body.light {
+        background-color: white;
+        color: black;
+      }
+      body.dark {
+        background-color: black;
+        color: white;
+      }
+      #conversation-history {
+        padding-bottom: 120px;
+      }
+     </style>
+
+    <script src="/scain/public/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
